@@ -1,0 +1,25 @@
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env*
+frontend/next-env.d.ts
+frontend/home/
+
+# Inner default project
+edubridge/node_modules/
+edubridge/.next/
+
+# Go binary
+backend/edubridge-backend
+backend/*.exe
+
+# Claude settings
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
